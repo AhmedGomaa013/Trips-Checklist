@@ -1,6 +1,6 @@
 const toKg = (value) => `${Number(value).toFixed(1).replace(/\.0$/, '')} kg`
 
-const MAX_WEIGHT_FACTOR = 0.9
+const MAX_WEIGHT_FACTOR = 1
 
 const getWeightedSets = (
   maxWeight,
@@ -46,10 +46,10 @@ const exerciseDays = [
         weightBreakdown: getWeightedSets(72.5, 0.95, 0.99),
       },
       {
-        name: 'Squat Barbell',
-        sets: '3 x 3-5 (95-99%)',
+        name: 'Bulgarian Squat',
+        sets: '3 x 3-5',
         note: 'Rest 3-5 min',
-        weightBreakdown: getWeightedSets(50, 0.95, 0.99),
+        weightBreakdown: [toKg(10), toKg(10), toKg(10)],
       },
       {
         name: 'Hip Trust',
